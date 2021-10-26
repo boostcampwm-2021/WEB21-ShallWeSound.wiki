@@ -5,6 +5,9 @@
 
 ### 회의록
 <details>
+<summary>회의록</summary>
+<div markdown="1">
+<details>
 <summary>1주차</summary>
 <div markdown="1">
 - [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
@@ -49,6 +52,8 @@
 <div markdown="1">
 - [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
 - [Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
+</div>
+</details>
 </div>
 </details>
 
