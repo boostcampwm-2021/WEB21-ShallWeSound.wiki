@@ -1,11 +1,11 @@
-## 팀원
+## 👨‍👩‍👦 팀원
 - [개요](www.google.com)
 - [팀원](www.google.com)
 
-## 문서
+## 📝 문서
 - [기획서](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWEB21%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-## 스크럼
+## 👨🏻‍💻 스크럼
 <details>
 <summary>회의록</summary>
 <ul markdown="1">
@@ -59,7 +59,7 @@
 </ul>
 </details>
 
-## 회고
+## 🤔 회고
 <details>
 <summary>1주차</summary>
 <div markdown="1">
