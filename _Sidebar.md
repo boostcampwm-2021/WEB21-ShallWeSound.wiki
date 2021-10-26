@@ -1,9 +1,9 @@
-### 팀원
+## 팀원
 
-### 문서
+## 문서
 - [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
 
-### 스크럼
+## 스크럼
 <details>
 <summary>회의록</summary>
 <div markdown="1">
@@ -57,7 +57,7 @@
 </div>
 </details>
 
-### 회고
+## 회고
 <details>
 <summary>1주차</summary>
 <div markdown="1">
