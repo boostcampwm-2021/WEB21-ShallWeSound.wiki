@@ -6,6 +6,7 @@
 - [기획서](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWEB21%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ### 👨🏻‍💻 스크럼
+<ul>
 <details>
 <summary>회의록</summary>
 <ul markdown="1">
@@ -58,8 +59,10 @@
 </details>
 </ul>
 </details>
+</ul>
 
 ### 🤔 회고
+<ul>
 <details>
 <summary>회고록</summary>
 <ul markdown="1">
@@ -100,5 +103,5 @@
 </details>
 </ul>
 </details>
-
+</ul>
 
