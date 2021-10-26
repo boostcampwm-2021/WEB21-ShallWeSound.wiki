@@ -3,7 +3,7 @@
 - [팀원](www.google.com)
 
 ## 문서
-- [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
+- [기획서](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWEB21%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 스크럼
 <details>
