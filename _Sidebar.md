@@ -1,5 +1,5 @@
 ## 👨‍👩‍👦 팀원
-- [개요](www.google.com)
+- [개요](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki)
 - [팀원](www.google.com)
 
 ## 📝 문서
