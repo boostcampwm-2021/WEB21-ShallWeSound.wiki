@@ -1,13 +1,15 @@
-### 기획서
+### 팀원
 
+### 문서
+- [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
 
 ### 회의록
 <details>
 <summary>1주차</summary>
-```
-[Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-[Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
-```
+<div markdown="1">
+- [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
+- [Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
+</div>
 </details>
 
 ### 회고
