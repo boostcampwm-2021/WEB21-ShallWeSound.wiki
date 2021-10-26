@@ -3,12 +3,12 @@
 - [팀원](www.google.com)
 
 ## 문서
-- [기획서](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWEB21%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
 
 ## 스크럼
 <details>
 <summary>회의록</summary>
-<div markdown="1">
+<ul markdown="1">
 <details>
 <summary>1주차</summary>
 <ul markdown="1">
@@ -56,7 +56,7 @@
 - [Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
 </div>
 </details>
-</div>
+</ul>
 </details>
 
 ## 회고
