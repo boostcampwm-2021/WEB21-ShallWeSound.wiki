@@ -26,32 +26,26 @@
 
 **3. component**
 - app component
-<br/>
 ![](https://i.imgur.com/ShKhHvb.png)
 <br/>
 
 - main page component
-<br/>
 ![](https://i.imgur.com/muexFn4.png)
 <br/>
 
 - result page (search result page) component
-<br/>
 ![](https://i.imgur.com/0VLKhYO.png)
 <br/>
 
 - music streaming page component
-<br/>
 ![](https://i.imgur.com/DtvjOZc.png)
 <br/>
 
 - music sharing page component
-<br/>
 ![](https://i.imgur.com/noMWpMb.png)
 <br/>
 
 - music upload page component
-<br/>
 ![](https://i.imgur.com/3StlRcP.png)
 <br/>
 
