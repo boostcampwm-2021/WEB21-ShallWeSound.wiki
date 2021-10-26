@@ -61,38 +61,44 @@
 
 ## 🤔 회고
 <details>
+<summary>회고록</summary>
+<ul markdown="1">
+<details>
 <summary>1주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
 
 <details>
 <summary>2주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
 
 <details>
 <summary>3주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
 
 <details>
 <summary>4주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
 
 <details>
 <summary>5주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
 <details>
 
 <summary>6주차</summary>
-<div markdown="1">
-</div>
+<ul markdown="1">
+</ul>
 </details>
+</ul>
+</details>
+
 
