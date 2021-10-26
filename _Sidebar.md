@@ -1,4 +1,4 @@
-## 👨‍👩‍👦 팀원
+## 👨‍👩‍👦 SWS
 - [개요](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki)
 - [팀원](www.google.com)
 
