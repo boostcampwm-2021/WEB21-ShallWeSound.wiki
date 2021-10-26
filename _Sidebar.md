@@ -11,10 +11,10 @@
 <div markdown="1">
 <details>
 <summary>1주차</summary>
-<div markdown="1">
-- [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
-- [Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
-</div>
+<ul markdown="1">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day1-%ED%9A%8C%EC%9D%98%EB%A1%9D">Day01</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum">Day02</a>
+</ul>
 </details>
 
 <details>
