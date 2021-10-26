@@ -3,7 +3,7 @@
 ### 문서
 - [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
 
-### 회의록
+### 스크럼
 <details>
 <summary>회의록</summary>
 <div markdown="1">
