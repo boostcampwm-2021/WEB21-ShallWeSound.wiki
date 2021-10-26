@@ -89,3 +89,7 @@
 ### Stream Page ###
 
 ![](https://i.imgur.com/SJyY9rI.png)
+
+
+## 참고자료
+- C4 관련 자료: https://engineering.linecorp.com/ko/blog/diagramming-c4-model-c4-plantuml/#DiagrammingsoftwarearchitectureusingC4modelandC4PlantUML_ko-C4%EB%AA%A8%EB%8D%B8
