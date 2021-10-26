@@ -36,6 +36,7 @@
 </div>
 </details>
 
+<details>
 <summary>5주차</summary>
 <div markdown="1">
 - [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
