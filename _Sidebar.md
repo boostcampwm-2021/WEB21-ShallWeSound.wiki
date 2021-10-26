@@ -1,6 +1,6 @@
 ## 팀원
-- 개요
-- 팀원
+- [개요](www.google.com)
+- [팀원](www.google.com)
 
 ## 문서
 - [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
