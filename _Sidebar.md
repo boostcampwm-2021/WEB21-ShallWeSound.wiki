@@ -1,4 +1,6 @@
 ## 팀원
+- 개요
+- 팀원
 
 ## 문서
 - [기획서](https://ovenapp.io/view/TOLrmEpGK565udiw0K8PMyIBunBHNgLX#Hdtk0)
