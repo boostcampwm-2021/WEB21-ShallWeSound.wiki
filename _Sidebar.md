@@ -13,6 +13,7 @@
 <ul markdown="1">
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day1-%ED%9A%8C%EC%9D%98%EB%A1%9D">Day01</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum">Day02</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day3-Daily-Scrum">Day03</a>
 </ul>
 </details>
 
