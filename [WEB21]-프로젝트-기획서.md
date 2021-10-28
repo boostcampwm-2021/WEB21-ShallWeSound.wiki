@@ -13,7 +13,6 @@
     - 이 기능을 통해 다수의 사용자가 하나의 노래를 동시에 같이 청취할 수 있습니다. 
     - 채팅을 통한 의사소통도 가능합니다.
 
-
 ## 2. C4 diagram
 
 **1. context**
@@ -23,42 +22,31 @@
 
 **2. container**
 
-![](https://i.imgur.com/Gm0FcvP.png)
+![](https://i.imgur.com/QVFGobD.png)
 <br/>
 
 **3. component**
 
 - app component
 
-![](https://i.imgur.com/ShKhHvb.png)
+![](https://i.imgur.com/gVmxy8r.png)
+<br/>
+
+- header component of app
+
+
+![](https://i.imgur.com/Zddog6v.png)
 <br/>
 
 - main page component
 
-![](https://i.imgur.com/muexFn4.png)
+![](https://i.imgur.com/6fJlufu.png)
 <br/>
 
 - result page (search result page) component
 
-![](https://i.imgur.com/0VLKhYO.png)
+![](https://i.imgur.com/qKALsQj.png)
 <br/>
-
-- music streaming page component
-
-![](https://i.imgur.com/DtvjOZc.png)
-<br/>
-
-- music sharing page component
-
-![](https://i.imgur.com/noMWpMb.png)
-<br/>
-
-- music upload page component
-
-![](https://i.imgur.com/3StlRcP.png)
-<br/>
-
-
 
 
 
