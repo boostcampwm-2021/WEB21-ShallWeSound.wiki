@@ -5,7 +5,7 @@
 <details>
 <summary>기획서</summary>
 <ul markdown="1">
-<li><a href="">개요</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/ShallWeSound">개요</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWEB21%5D-C4-Diagram">C4 Diagram</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-EPIC-STORY-TASK">EPIC-STROY-TASK</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/ERD-&-API">ERD & API</a>
