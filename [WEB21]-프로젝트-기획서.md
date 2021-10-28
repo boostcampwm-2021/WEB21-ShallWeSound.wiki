@@ -53,30 +53,21 @@
 
 ## 3. MockUp Design
 
-### Main Page ###
+**Result Page** 
 
-![](https://i.imgur.com/joB6VD9.png)
+![](https://i.imgur.com/46ZODD2.png)
 
-### Result Page ###
+**Main Page**
 
-![](https://i.imgur.com/kCWj32n.png)
+![](https://i.imgur.com/wJFYXFX.png)
 
-### Share Page ###
+**Room**
 
-![](https://i.imgur.com/E8ge1zX.png)
+![](https://i.imgur.com/Tj1W52r.png)
 
-### Room Page ###
+**Modals**
 
-![](https://i.imgur.com/e2aQRVZ.png)
-
-### Upload Page ###
-
-![](https://i.imgur.com/CjJ9YYn.png)
-
-
-### Stream Page ###
-
-![](https://i.imgur.com/SJyY9rI.png)
+![](https://i.imgur.com/edIZ4hM.png)
 
 ## 4. ERD & API
 ![](https://i.imgur.com/MqEBSRm.png)
