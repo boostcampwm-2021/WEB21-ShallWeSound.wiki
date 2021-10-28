@@ -1,5 +1,5 @@
 
-## 3. MockUp Design
+## MockUp Design
 
 **Result Page** 
 
