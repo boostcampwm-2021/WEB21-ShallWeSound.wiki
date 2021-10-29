@@ -1,9 +1,6 @@
 
 ## MockUp Design
 
-**Result Page** 
-
-![](https://i.imgur.com/46ZODD2.png)
 
 **Main Page**
 
@@ -12,6 +9,11 @@
 **Room**
 
 ![](https://i.imgur.com/Tj1W52r.png)
+
+**Result Page** 
+
+![](https://i.imgur.com/46ZODD2.png)
+
 
 **Modals**
 
