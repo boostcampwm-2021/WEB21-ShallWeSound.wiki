@@ -75,41 +75,33 @@
 <details>
 <summary>회고록</summary>
 <ul markdown="1">
-
-<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum">1주차</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">1주차</a>
 <ul markdown="1">
 </ul>
 
 
-<details>
-<summary>2주차</summary>
-<ul markdown="1">
+<ul markdown="2">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">2주차</a>
+<ul markdown="2">
 </ul>
-</details>
 
-<details>
-<summary>3주차</summary>
-<ul markdown="1">
+<ul markdown="3">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">3주차</a>
+<ul markdown="3">
 </ul>
-</details>
 
-<details>
-<summary>4주차</summary>
-<ul markdown="1">
+<ul markdown="4">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">4주차</a>
+<ul markdown="4">
 </ul>
-</details>
 
-<details>
-<summary>5주차</summary>
-<ul markdown="1">
+<ul markdown="5">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">5주차</a>
+<ul markdown="5">
 </ul>
-</details>
-<details>
 
-<summary>6주차</summary>
-<ul markdown="1">
+<ul markdown="6">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">6주차</a>
+<ul markdown="6">
 </ul>
-</details>
-</ul>
-</details>
 
