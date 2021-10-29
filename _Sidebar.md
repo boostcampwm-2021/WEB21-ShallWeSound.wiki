@@ -81,7 +81,6 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">4주차</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">5주차</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/WEEK1-%ED%9A%8C%EA%B3%A0">6주차</a>
-<ul markdown="1">
 </ul>
 
 
