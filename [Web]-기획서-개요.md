@@ -12,3 +12,18 @@
     - 방을 검색하여 원하는 방에 입장 가능합니다.
     - 이 기능을 통해 다수의 사용자가 하나의 노래를 동시에 같이 청취할 수 있습니다. 
     - 채팅을 통한 의사소통도 가능합니다.
+
+## 2. 기술스택
+  - Web
+    - socket
+  - Front
+    - React + JavaScript(TypeScript) + HTML + CSS (+ peerjs)
+    - CRA 기반 
+  - Back
+    - Express + Node.js
+  - Production
+    - pm2, Nginx, nCloud, Github Action
+  - DB
+    - MySQL
+  - 협업툴
+  - Git, Github
