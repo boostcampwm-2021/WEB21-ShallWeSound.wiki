@@ -1,6 +1,6 @@
 ### 👨‍👩‍👦 SWS
 - [개요](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki)
-
+- [Ground Rule](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Ground-Rule)
 ### 📝 문서
 <details>
 <summary>기획서</summary>
