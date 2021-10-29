@@ -75,11 +75,11 @@
 <details>
 <summary>회고록</summary>
 <ul markdown="1">
-<details>
+
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum">1주차</a>
 <ul markdown="1">
 </ul>
-</details>
+
 
 <details>
 <summary>2주차</summary>
