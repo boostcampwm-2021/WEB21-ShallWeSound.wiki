@@ -33,7 +33,7 @@
 <summary>2주차</summary>
 <div markdown="1">
 <ul markdown="1">
-<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day1-%ED%9A%8C%EC%9D%98%EB%A1%9D">Day01</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day6-Daily-Scrum">Day06</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day7-Daily-Scrum">Day07</a>
 </ul>
 
