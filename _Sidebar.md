@@ -36,6 +36,7 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day6-Daily-Scrum">Day06</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day7-Daily-Scrum">Day07</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day8-Daily-Scrum">Day08</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day9-Daily-Scrum">Day09</a>
 </ul>
 
 </div>
