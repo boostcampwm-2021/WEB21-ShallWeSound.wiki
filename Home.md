@@ -8,3 +8,5 @@
 |         [@seongjunme](https://github.com/seongjunme)         |         [@kbpark9898](https://github.com/kbpark9898)         |            [@jsl0149](https://github.com/jsl0149)            |         [@doggydeok2](https://github.com/doggydeok2)         |
 
 - 목표: 음악의 업로드 및 청취가 가능하며, 여러 사람들이 동시에 같은 곡을 들을 수 있는 플랫폼 개발
+
+- 배표 URL: http://http://101.101.209.122:3001/
