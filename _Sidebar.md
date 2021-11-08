@@ -33,6 +33,8 @@
 <summary>2주차</summary>
 <div markdown="1">
 <ul markdown="1">
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5Bweb21%5D-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">2주차 스프린트</a>
+
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day6-Daily-Scrum">Day06</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day7-Daily-Scrum">Day07</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day8-Daily-Scrum">Day08</a>
@@ -46,7 +48,7 @@
 <summary>3주차</summary>
 <div markdown="1">
 <ul markdown="1">
-<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">3주차 스프린트
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">3주차 스프린트</a>
 </ul>
 </div>
 </details>
