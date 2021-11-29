@@ -52,9 +52,6 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day12-Daily-Scrum">Day12</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day13-Daily-Scrum">Day13</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day14-Daily-Scrum">Day14</a>
-
-
-
 </ul>
 </div>
 </details>
@@ -68,6 +65,7 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day17-Daily-Scrum">Day17</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day18-Daily-Scrum">Day18</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day19-Daily-Scrum">Day19</a>
+</ul>
 </div>
 </details>
 
@@ -79,15 +77,14 @@
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day22-Daily-Scrum">Day22</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day23-Daily-Scrum">Day23</a>
 <li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day24-Daily-Scrum">Day24</a>
-
+</ul>
 </div>
 </details>
 
 <details>
 <summary>6주차</summary>
 <div markdown="1">
-- [Day02](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
-- [Day01](https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-Day2-Daily-Scrum)
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-6%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">6주차 스프린트</a>
 </div>
 </details>
 </ul>
