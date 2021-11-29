@@ -85,7 +85,7 @@
 <summary>6주차</summary>
 <div markdown="1">
 <ul>
-<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">6주차 스프린트</a>
+<li><a href="https://github.com/boostcampwm-2021/WEB21-ShallWeSound/wiki/%5BWeb21%5D-6%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">6주차 스프린트</a>
 </ul>
 </div>
 </details>
