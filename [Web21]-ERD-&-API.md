@@ -1,7 +1,7 @@
 
 ## ERD & API
 ![](https://i.imgur.com/MqEBSRm.png)
-
+![](https://i.imgur.com/MQgKvPm.png)
 
 
 **GET /api/music/{MID}**
@@ -44,13 +44,11 @@
 ```
 
 
-
-**POST /api/music**
+**POST /upload**
 - 음악 업로드에 필요한 API
 ```json=
 //body
 {
-    name : 음악이름,
     singer : 가수,
     description : 곡 설명,
     thumbnail : 사진 파일,
@@ -59,3 +57,23 @@
 //response
 status 200
 ```
+
+**GET /api/rooms/userList/{roomTitle}**
+- 유저리스트 출력에 필요한 API
+```json=
+//reponse
+{
+   userList : 방에 접속해있는 유저 리스트,
+}
+```
+**GET /download**
+- 노래 재생에 필요한 API
+```json=
+//reponse
+{
+   sigendURL : 오브젝트 스토리지에 있는 데이터에 접근할 수 있는 URL, 
+}
+```
+
+
+
