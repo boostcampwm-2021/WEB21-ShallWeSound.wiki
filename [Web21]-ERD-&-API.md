@@ -75,5 +75,25 @@ status 200
 }
 ```
 
+**GET /oauth/kakao**
+- KAKAO 인증에 필요한 API
+```json=
+//reponse
+{
+   userID : userID를 저장한 Cookie,
+   userEmail : userEmail을 저장한 Cookie,
+   jwt : jwt를 저장한 Cookie,
+}
+```
+**GET /oauth/github**
+- GITHUB 인증에 필요한 API
+```json=
+//reponse
+{
+   userID : userID를 저장한 Cookie,
+   userEmail : userEmail을 저장한 Cookie,
+   jwt : jwt를 저장한 Cookie,
+}
+```
 
 
