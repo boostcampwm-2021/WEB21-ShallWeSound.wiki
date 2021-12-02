@@ -10,3 +10,5 @@
 - 목표: 음악의 업로드 및 청취가 가능하며, 여러 사람들이 동시에 같은 곡을 들을 수 있는 플랫폼 개발
 
 - 배표 URL: https://shallwesound.p-e.kr/
+
+- 데모 URL: https://youtu.be/QFsPfJG2XYY
